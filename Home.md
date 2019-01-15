@@ -5,13 +5,12 @@ En esta wiki se van a documentar las funciones de la API.
 1. Introducción
 2. Instalación
 3. Primeros pasos
-4. Funciones
-    1. Piso(deprecated)
-    2. Inmueble
-    3. Inquilino
-    4. Propietario
-    5. Reserva
-    6. Pago
+4. [Funciones](https://github.com/mmasser95/pruebasnode/wiki/Funciones)
+    1. [Inmueble](https://github.com/mmasser95/pruebasnode/wiki/Funciones/#inmueble)
+    2. [Inquilino](https://github.com/mmasser95/pruebasnode/wiki/Funciones/#inquilino)
+    3. [Propietario](https://github.com/mmasser95/pruebasnode/wiki/Funciones/#propietario)
+    4. [Reserva](https://github.com/mmasser95/pruebasnode/wiki/Funciones/#reserva)
+    5. [Pago](https://github.com/mmasser95/pruebasnode/wiki/Funciones/#pago)
 5. Login
 6. Funcionamiento
 
